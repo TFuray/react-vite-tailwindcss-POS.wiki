@@ -5,7 +5,7 @@ Login page -> page displaying tables -> page you can punch in orders, categories
 
 
 Main Page displaying tables
-![image](https://user-images.githubusercontent.com/103867568/220192227-8826071c-c505-425c-8ab7-19eae79a2307.png)
+![image](https://user-images.githubusercontent.com/103867568/220194637-8c64fe93-b8ef-4e85-8085-12997c5bb9e9.png)
 
 
 Clicking a table will bring you to the order page.
